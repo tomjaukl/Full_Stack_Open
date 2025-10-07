@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>introdemo</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <script>
+      const t = [1,2,3];
+      const m1 = t.map( value => value * 3 );
+      console.log(m1);
+      const m2 = t.map( value => '<li>' + value + '</li>');
+      console.log(m2);
+    </script>
+  </body>
+</html>
